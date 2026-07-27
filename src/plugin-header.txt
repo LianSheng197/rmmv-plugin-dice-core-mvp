@@ -1,0 +1,25 @@
+/*:
+ * @plugindesc v__DICE_CORE_VERSION__ 玩家在指定地圖化身為骰子，並依移動方向更新姿態。
+ * @author uwspro
+ *
+ * @help
+ * 版本：__DICE_CORE_VERSION__
+ *
+ * 在需要玩家化身為骰子的地圖備註中加入：
+ *
+ *   <DiceMap>
+ *
+ * 進入該地圖時會自動啟用骰子模式，離開後恢復領隊原本的行走圖。
+ *
+ * 插件指令（通常用不到）：
+ *   DiceEnable
+ *   DiceDisable
+ *   DiceReset
+ *
+ * 腳本讀取：
+ *   $gameSystem.diceTopFace()
+ *   $gameSystem.diceFaceAt("front")
+ *
+ * 可用位置：
+ *   top、bottom、left、right、front、back
+ */
