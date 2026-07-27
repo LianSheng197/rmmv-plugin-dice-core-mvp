@@ -15,4 +15,22 @@
     |<img src="./assets/author.png" style="width: 50px">|意粉@慢七小時的國度|@evinhokeychainboy|
 
 
-## 
+## 直接下載
+[Release](https://github.com/LianSheng197/rmmv-plugin-dice-core-mvp/releases)
+
+## 或者你想編譯原始碼
+此專案有限定 node.js 與 npm 版本，這很大程度只是表示作者我的環境而已。  
+如果你的環境版本不一樣，可以到 [package.json](./package.json) 刪除裏面的 `engines` 屬性。  
+
+不過我不能保證過舊的環境可以有相同的編譯結果，請小心使用。
+
+```sh
+# 安裝環境
+npm ci
+
+# 建置發行版
+npm run build
+
+# 建置開發版
+npm run build:dev
+```
